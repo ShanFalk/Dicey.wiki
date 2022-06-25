@@ -8,7 +8,7 @@
 | ------------- | ------------- | ------------- |
 | id  | INT  | not null, primary key  |
 | username  | STRING  | not null, unique, min length 3, max length 30  |
-| email  | STRING  | not null, unique, min length 3, max length 256  |
+| email  | STRING  | not null, unique, min length 3, max length 255  |
 | hashedPassword  | STRING.BINARY  | not null  |
 | imgUrl | TEXT | |
 | bio | TEXT | |
@@ -19,7 +19,7 @@
 |  Column Name  | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | INT  | not null, primary key  |
-| title  | STRING  | not null, min length 3, max length 256  |
+| title  | STRING  | not null, min length 3, max length 255  |
 | description | TEXT | |
 | pdfUrl | TEXT | not null |
 | price | FLOAT | not null, min 0.01, max 9.99 |
