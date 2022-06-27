@@ -1,7 +1,6 @@
 ## Brews / Content
 * GET /api/brews
 * GET /api/brews/:brewId
-* GET /api/brews/:query
 * POST /api/brews/
 * PUT /api/brews/:brewId
 * DELETE /api/brews/:brewId
@@ -21,3 +20,6 @@
 * POST /api/reviews
 * DELETE /api/reviews/:reviewId
 * PUT /api/reviews/:reviewId
+
+## Tags
+* GET /api/tags
