@@ -5,7 +5,7 @@
 * ‘ /search?q=:userInput ’
 
 ## Post Listings (Singular):
-* ‘ /brew/:id ’
+* ‘ /brews/:id ’
 
 ## Personal Library: 
 * ‘ /profile/:userId ’
