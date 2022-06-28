@@ -2,7 +2,7 @@
 * ‘ / ’
 
 ## Post Listings (Collective), Search: 
-* ‘ /search?q=:userInput ’
+* ‘ /search?term=:userInput ’
 
 ## Post Listings (Singular):
 * ‘ /brews/:id ’
